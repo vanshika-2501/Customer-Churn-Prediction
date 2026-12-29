@@ -1,4 +1,3 @@
-
 import os
 import joblib
 import streamlit as st
@@ -8,7 +7,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 # =========================================================
-# PAGE CONFIGURATION
+# PAGE CONFIGURATION #
 # =========================================================
 
 st.set_page_config(
